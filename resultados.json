@@ -1,0 +1,51 @@
+[
+  {
+    "operacion": 1,
+    "contratoID": 303753874848,
+    "estado": "won",
+    "profit": 0.95,
+    "acumulado": 0.95
+  },
+  {
+    "operacion": 2,
+    "contratoID": 303754239928,
+    "estado": "won",
+    "profit": 0.95,
+    "acumulado": 1.9
+  },
+  {
+    "operacion": 3,
+    "contratoID": 303754627208,
+    "estado": "won",
+    "profit": 0.95,
+    "acumulado": 2.85
+  },
+  {
+    "operacion": 4,
+    "contratoID": 303755034828,
+    "estado": "won",
+    "profit": 0.95,
+    "acumulado": 3.8
+  },
+  {
+    "operacion": 5,
+    "contratoID": 303755471628,
+    "estado": "won",
+    "profit": 0.95,
+    "acumulado": 4.75
+  },
+  {
+    "operacion": 6,
+    "contratoID": 303755858368,
+    "estado": "won",
+    "profit": 0.95,
+    "acumulado": 5.7
+  },
+  {
+    "operacion": 7,
+    "contratoID": 303756204808,
+    "estado": "lost",
+    "profit": -1,
+    "acumulado": 4.7
+  }
+]
